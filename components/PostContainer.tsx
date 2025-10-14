@@ -2,7 +2,9 @@ import { ImageSourcePropType } from "react-native";
 import React from "react";
 import { View, StyleSheet } from "react-native";
 import { HEADERPOST_ITEMS } from "../data/headerpost-items";
+import { IMAGEPOST_ITEMS } from "../data/imagepost-items";
 import PostHeaderContainer from "./PostHeaderContainer";
+import PostImageContainer from "./PostImageContainer";
 
 type TypePostContainer = {
   id: number;
@@ -11,19 +13,28 @@ type TypePostContainer = {
   profilePictureImageSource: ImageSourcePropType;
   postImageSource: ImageSourcePropType;
 };
-
 const PostContainer = () => {
   return (
-    <View>
-      {HEADERPOST_ITEMS.map((item, index) => (
-        <PostHeaderContainer
-          key={index}
-          author={item.author}
-          song={item.song}
-          profilePictureImageSource={item.profilePictureImageSource}
-        />
-      ))}
-    </View>
+    <>
+      <View>
+        {HEADERPOST_ITEMS.map((item, index) => (
+          <PostHeaderContainer
+            key={index}
+            author={item.author}
+            song={item.song}
+            profilePictureImageSource={item.profilePictureImageSource}
+          />
+        ))}
+      </View>
+      <View>
+        {IMAGEPOST_ITEMS.map((item, index) => (
+          <PostImageContainer
+            key={index}
+            postImageSource={item.postImageSource}
+          />
+        ))}
+      </View>
+    </>
   );
 };
 

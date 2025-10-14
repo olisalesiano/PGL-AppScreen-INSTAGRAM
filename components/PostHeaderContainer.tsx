@@ -20,12 +20,11 @@ const PostHeaderContainer: React.FC<TypeHeaderPostContainer> = ({
 
 const styles = StyleSheet.create({
   container: {
-    marginTop: 1,
+    marginTop: 0.5,
     flexDirection: "row",
     alignItems: "center",
     backgroundColor: "#0b0e12",
     padding: 10,
-    marginBottom: 10,
   },
   profileImage: {
     width: 45,
