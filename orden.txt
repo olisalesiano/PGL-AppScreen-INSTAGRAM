@@ -1,0 +1,32 @@
+Componentes Principales:
+
+PostCard.tsx - El contenedor completo de cada post
+
+Contiene todos los subcomponentes
+Similar a tu Card.tsx actual pero más específico para Instagram
+
+
+PostHeader.tsx - La cabecera del post
+
+Avatar del usuario
+Nombre de usuario (wawawiwacomics)
+Información de música (Mohit Saini • Path to Peace)
+Botón de tres puntos (menú)
+
+
+PostImage.tsx o PostCarousel.tsx
+
+Para mostrar la imagen/comic
+Incluye los indicadores de página (dots: • • • •)
+Maneja el swipe entre múltiples imágenes
+
+
+PostActions.tsx - La barra de acciones
+
+Botones: Like (corazón), Comentar, Compartir, Guardar
+Muestra los contadores: 68.1K likes, 89 comentarios, etc.
+
+
+PostFooter.tsx - Información adicional
+
+Fecha de publicación ("17 September")
