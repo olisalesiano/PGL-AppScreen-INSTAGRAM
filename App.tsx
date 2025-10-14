@@ -1,33 +1,50 @@
 import React from "react";
-import { View, StyleSheet } from "react-native";
+import { View, StyleSheet, Text, Image } from "react-native";
 
 export default function App() {
   return (
     <View style={styles.container}>
-      <View></View>
+      <View style={styles.appHeader}>
+        <Image
+          style={styles.appHeaderImage}
+          source={require("./assets/interactive-icons/arrow-left.png")}
+        ></Image>
+        <Text style={styles.appHeaderText}>Posts</Text>
+      </View>
+      <View style={styles.body}>
+        <Text>Body</Text>
+      </View>
     </View>
   );
 }
 
 const styles = StyleSheet.create({
   container: {
-    flex: 1,
+    flex: 5,
     backgroundColor: "transparent",
   },
-  header: {
+  appHeader: {
+    flexDirection: "row",
+    paddingTop: 35,
     flex: 1,
-    backgroundColor: "#1d4e85cc",
+    backgroundColor: "#0c0f14",
     alignItems: "center",
-    justifyContent: "center",
+    paddingLeft: 30,
+    color: "#f8faf9",
+  },
+  appHeaderText: {
+    paddingLeft: 30,
+    color: "#f8faf9",
+    fontSize: 35,
+    fontWeight: "bold",
+  },
+  appHeaderImage: {
+    height: 42,
+    width: 42,
+    tintColor: "white",
   },
   body: {
-    flex: 14,
-    backgroundColor: "#d3d3d3cc",
-  },
-  footer: {
-    flex: 1,
-    backgroundColor: "#7a2ab2cc",
-    alignItems: "center",
-    justifyContent: "center",
+    flex: 10,
+    backgroundColor: "#f8faf9",
   },
 });

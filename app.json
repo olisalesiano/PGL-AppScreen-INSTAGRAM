@@ -1,10 +1,10 @@
 {
   "expo": {
-    "name": "primera-app",
-    "slug": "primera-app",
+    "name": "PGL-AppScreen-INSTAGRAM",
+    "slug": "PGL-AppScreen-INSTAGRAM",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
+    "icon": "./assets/icon-instagram.png",
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
     "splash": {
