@@ -1,13 +1,8 @@
-<<<<<<< Updated upstream
 import { ImageSourcePropType } from "react-native";
 import React from "react";
 import { View, StyleSheet } from "react-native";
-=======
-import React from "react";
-import { View, StyleSheet, ImageSourcePropType } from "react-native";
-import PostHeaderContainer from "./PostHeaderContainer";
 import { HEADERPOST_ITEMS } from "../data/headerpost-items";
->>>>>>> Stashed changes
+import PostHeaderContainer from "./PostHeaderContainer";
 
 type TypePostContainer = {
   id: number;
@@ -17,16 +12,6 @@ type TypePostContainer = {
   postImageSource: ImageSourcePropType;
 };
 
-<<<<<<< Updated upstream
-const PostContainer: React.FC<TypePostContainer> = ({
-  id,
-  author,
-  song,
-  profilePictureImageSource,
-  postImageSource,
-}) => {
-  return <View></View>;
-=======
 const PostContainer = () => {
   return (
     <View>
@@ -40,7 +25,6 @@ const PostContainer = () => {
       ))}
     </View>
   );
->>>>>>> Stashed changes
 };
 
 const styles = StyleSheet.create({});
