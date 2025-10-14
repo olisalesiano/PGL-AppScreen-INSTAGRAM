@@ -1,5 +1,6 @@
 import React from "react";
-import { View, StyleSheet, Text, Image } from "react-native";
+import { View, StyleSheet, Text, Image, ScrollView } from "react-native";
+import PostContainer from "./components/PostContainer";
 
 export default function App() {
   return (
@@ -8,29 +9,29 @@ export default function App() {
         <Image
           style={styles.appHeaderImage}
           source={require("./assets/interactive-icons/arrow-left.png")}
-        ></Image>
+        />
         <Text style={styles.appHeaderText}>Posts</Text>
       </View>
-      <View style={styles.body}>
-        <Text>Body</Text>
-      </View>
+      <ScrollView style={styles.body}>
+        <PostContainer />
+      </ScrollView>
     </View>
   );
 }
 
 const styles = StyleSheet.create({
   container: {
-    flex: 5,
+    flex: 1,
     backgroundColor: "transparent",
   },
   appHeader: {
     flexDirection: "row",
-    paddingTop: 35,
-    flex: 1,
-    backgroundColor: "#0c0f14",
+    paddingTop: 45,
+    backgroundColor: "#0b0e12",
     alignItems: "center",
     paddingLeft: 30,
-    color: "#f8faf9",
+    paddingBottom: 10,
+    height: 100,
   },
   appHeaderText: {
     paddingLeft: 30,
@@ -44,7 +45,7 @@ const styles = StyleSheet.create({
     tintColor: "white",
   },
   body: {
-    flex: 10,
-    backgroundColor: "#f8faf9",
+    flex: 1,
+    backgroundColor: "#272727ff",
   },
 });
