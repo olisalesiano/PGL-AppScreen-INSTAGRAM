@@ -1,8 +1,15 @@
+<<<<<<< Updated upstream
 import { ImageSourcePropType } from "react-native";
 import React from "react";
 import { View, StyleSheet } from "react-native";
 import { HEADERPOST_ITEMS } from "../data/headerpost-items";
 import PostHeaderContainer from "./PostHeaderContainer";
+=======
+import React from "react";
+import { View, StyleSheet, ImageSourcePropType } from "react-native";
+import PostHeaderContainer from "./PostHeaderContainer";
+import { HEADERPOST_ITEMS } from "../data/headerpost-items";
+>>>>>>> Stashed changes
 
 type TypePostContainer = {
   id: number;
