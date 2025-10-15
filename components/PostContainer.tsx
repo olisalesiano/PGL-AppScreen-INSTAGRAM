@@ -1,3 +1,4 @@
+<<<<<<< Updated upstream
 import { ImageSourcePropType } from "react-native";
 import React from "react";
 import { View, StyleSheet } from "react-native";
@@ -8,6 +9,12 @@ import PostHeaderContainer from "./PostHeaderContainer";
 import { IMAGEPOST_ITEMS } from "../data/imagepost-items";
 import { FOOTERPOST_ITEMS } from "../data/footerpost-items";
 import PostHeaderContainer from "./PostHeaderContainer";
+=======
+import React from "react";
+import { View, StyleSheet, ImageSourcePropType } from "react-native";
+import PostHeaderContainer from "./PostHeaderContainer";
+import { HEADERPOST_ITEMS } from "../data/headerpost-items";
+>>>>>>> Stashed changes
 import PostImageContainer from "./PostImageContainer";
 import PostFooterContainer from "./PostFooterContainer";
 >>>>>>> Stashed changes
