@@ -10,7 +10,6 @@ type TypePostContainer = {
   profilePictureImageSource: ImageSourcePropType;
   postImageSource: ImageSourcePropType;
 };
-
 const PostContainer = () => {
   return (
     <View>
