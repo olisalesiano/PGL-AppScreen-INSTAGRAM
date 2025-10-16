@@ -3,9 +3,6 @@ import { View, StyleSheet, ImageSourcePropType } from "react-native";
 import PostHeaderContainer from "./PostHeaderContainer";
 import { HEADERPOST_ITEMS } from "../data/headerpost-items";
 
-import PostImageContainer from "./PostImageContainer";
-import PostFooterContainer from "./PostFooterContainer";
-
 type TypePostContainer = {
   id: number;
   author: string;
@@ -13,6 +10,7 @@ type TypePostContainer = {
   profilePictureImageSource: ImageSourcePropType;
   postImageSource: ImageSourcePropType;
 };
+
 const PostContainer = () => {
   return (
     <View>

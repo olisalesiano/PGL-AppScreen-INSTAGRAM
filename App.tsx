@@ -26,7 +26,7 @@ const styles = StyleSheet.create({
   },
   appHeader: {
     flexDirection: "row",
-    paddingTop: 50,
+    paddingTop: 45,
     backgroundColor: "#0b0e12",
     alignItems: "center",
     paddingLeft: 30,

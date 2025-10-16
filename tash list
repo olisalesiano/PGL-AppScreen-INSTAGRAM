@@ -1,0 +1,65 @@
+[33m33d4eba[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mdevelop[m[33m)[m HEAD@{0}: checkout: moving from 5427e0472b076f51fff02dc816d30166d71c3b74 to develop
+[33m5427e04[m HEAD@{1}: checkout: moving from develop to 5427e0472b076f51fff02dc816d30166d71c3b74
+[33m33d4eba[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mdevelop[m[33m)[m HEAD@{2}: commit: Update PostContainer.tsx
+[33mf8c20d9[m HEAD@{3}: commit (merge): Merge branch 'PostContainer' into develop
+[33m5427e04[m HEAD@{4}: checkout: moving from PostContainer to develop
+[33m6710a22[m[33m ([m[1;32mPostContainer[m[33m)[m HEAD@{5}: commit: Update PostContainer.tsx
+[33m593adf2[m HEAD@{6}: checkout: moving from develop to PostContainer
+[33m5427e04[m HEAD@{7}: reset: moving to HEAD
+[33m5427e04[m HEAD@{8}: commit (merge): Merge branch 'PostFooterContainer' into develop
+[33mdcedd0c[m HEAD@{9}: checkout: moving from PostFooterContainer to develop
+[33m70d2154[m[33m ([m[1;32mPostFooterContainer[m[33m)[m HEAD@{10}: commit: Update:"Añadida la función del footer"
+[33mf3c5301[m HEAD@{11}: checkout: moving from develop to PostFooterContainer
+[33mdcedd0c[m HEAD@{12}: reset: moving to HEAD
+[33mdcedd0c[m HEAD@{13}: merge PostFooterContainer: Merge made by the 'ort' strategy.
+[33mc7fbe48[m[33m ([m[1;32mPostImageContainer[m[33m)[m HEAD@{14}: merge PostImageContainer: Fast-forward
+[33mb1da79c[m HEAD@{15}: checkout: moving from PostFooterContainer to develop
+[33mf3c5301[m HEAD@{16}: commit: Update:"New Icons"
+[33mb1da79c[m HEAD@{17}: checkout: moving from develop to PostFooterContainer
+[33mb1da79c[m HEAD@{18}: checkout: moving from PostImageContainer to develop
+[33mc7fbe48[m[33m ([m[1;32mPostImageContainer[m[33m)[m HEAD@{19}: commit: Feat:"Nueva clase PostImageContainer"
+[33mb1da79c[m HEAD@{20}: checkout: moving from develop to PostImageContainer
+[33mb1da79c[m HEAD@{21}: merge PostContainer: Merge made by the 'ort' strategy.
+[33m1328b10[m HEAD@{22}: checkout: moving from PostContainer to develop
+[33m593adf2[m HEAD@{23}: commit: Update
+[33mb3930a7[m HEAD@{24}: checkout: moving from develop to PostContainer
+[33m1328b10[m HEAD@{25}: merge PostHeaderContainer: Merge made by the 'ort' strategy.
+[33m6e765f0[m HEAD@{26}: checkout: moving from PostHeaderContainer to develop
+[33me4df276[m[33m ([m[1;32mPostHeaderContainer[m[33m)[m HEAD@{27}: commit: Feat:"PostHeaderContainer"
+[33m4a7b795[m HEAD@{28}: checkout: moving from PostHeaderContainer to PostHeaderContainer
+[33m4a7b795[m HEAD@{29}: reset: moving to 4a7b79533afb41bc4c89d686dbeb4c74de5bbf23
+[33ma571d66[m HEAD@{30}: checkout: moving from develop to PostHeaderContainer
+[33m6e765f0[m HEAD@{31}: checkout: moving from develop to develop
+[33m6e765f0[m HEAD@{32}: merge App: Merge made by the 'ort' strategy.
+[33mef6ace4[m HEAD@{33}: merge PostContainer: Merge made by the 'ort' strategy.
+[33ma571d66[m HEAD@{34}: merge PostHeaderContainer: Fast-forward
+[33m4a7b795[m HEAD@{35}: checkout: moving from PostHeaderContainer to develop
+[33ma571d66[m HEAD@{36}: checkout: moving from PostContainer to PostHeaderContainer
+[33mb3930a7[m HEAD@{37}: commit: Update:"Añadí el PostHeader"
+[33m4a7b795[m HEAD@{38}: checkout: moving from App to PostContainer
+[33m3ab39e3[m[33m ([m[1;32mApp[m[33m)[m HEAD@{39}: reset: moving to HEAD
+[33m3ab39e3[m[33m ([m[1;32mApp[m[33m)[m HEAD@{40}: commit: Update:"Añadí el PostHeader"
+[33mface28b[m HEAD@{41}: checkout: moving from PostHeaderContainer to App
+[33ma571d66[m HEAD@{42}: reset: moving to HEAD
+[33ma571d66[m HEAD@{43}: commit: Feat:"PostHeaderContainer"
+[33m4a7b795[m HEAD@{44}: checkout: moving from PostHeaderContainer to PostHeaderContainer
+[33m4a7b795[m HEAD@{45}: checkout: moving from develop to PostHeaderContainer
+[33m4a7b795[m HEAD@{46}: merge PostContainer: Fast-forward
+[33mface28b[m HEAD@{47}: checkout: moving from PostContainer to develop
+[33m4a7b795[m HEAD@{48}: commit: Feat:"PostContainer"
+[33mface28b[m HEAD@{49}: checkout: moving from PostContainer to PostContainer
+[33mface28b[m HEAD@{50}: checkout: moving from develop to PostContainer
+[33mface28b[m HEAD@{51}: checkout: moving from App to develop
+[33mface28b[m HEAD@{52}: checkout: moving from develop to App
+[33mface28b[m HEAD@{53}: merge App: Fast-forward
+[33mc81533b[m HEAD@{54}: checkout: moving from App to develop
+[33mface28b[m HEAD@{55}: checkout: moving from develop to App
+[33mc81533b[m HEAD@{56}: checkout: moving from App to develop
+[33mface28b[m HEAD@{57}: commit: feat/App:"Header"
+[33ma5babf6[m HEAD@{58}: checkout: moving from App to App
+[33ma5babf6[m HEAD@{59}: checkout: moving from App to App
+[33ma5babf6[m HEAD@{60}: commit: feature/App:"Creada la clase 'App'"
+[33mc81533b[m HEAD@{61}: checkout: moving from develop to App
+[33mc81533b[m HEAD@{62}: commit: feat:"Creación de proyecto principal"
+[33med04012[m[33m ([m[1;32mmaster[m[33m)[m HEAD@{63}: checkout: moving from master to develop
+[33med04012[m[33m ([m[1;32mmaster[m[33m)[m HEAD@{64}: commit (initial): Initial commit
