@@ -1,37 +1,53 @@
-# Implementación detallada iconos
+# Iconografía Implementada
 
-### 1. Importar la Librería
+## Introducción
 
-En cada componente donde uses iconos, necesitas importar FontAwesome:
+Este documento detalla todos los iconos utilizados en la aplicación, la librería de iconos empleada y ejemplos de implementación en código.
 
-```
+---
+
+## Librería de Iconos Utilizada
+
+**Nombre:** `@expo/vector-icons` (FontAwesome)  
+**Versión:** Incluida por defecto en Expo  
+**Documentación:** [Expo Icons](https://icons.expo.fyi/)  
+**Familia de iconos:** FontAwesome 5
+
+### ¿Por qué FontAwesome?
+
+- Integración nativa con Expo (sin instalación adicional)
+- Amplia variedad de iconos (más de 1,600 iconos)
+- Soporte para diferentes tamaños y colores
+- Excelente compatibilidad con React Native
+- Iconos vectoriales (escalables sin pérdida de calidad)
+
+---
+
+## Tabla de Iconos Implementados
+
+|  #  | **Nombre del Icono** | **Librería** | **Vista Previa** | **Ubicación**                     | **Código del Icono** |
+| :-: | :------------------- | :----------: | :--------------: | :-------------------------------- | :------------------: |
+|  1  | **Music Note**       | FontAwesome  |        🎵        | PostHeader - Indicador de canción |       `music`        |
+|  2  | **Heart**            | FontAwesome  |        ❤️        | PostFooter - Botón de like        |       `heart`        |
+|  3  | **Comment**          | FontAwesome  |        💬        | PostFooter - Botón de comentario  |      `comment`       |
+|  4  | **Repost**           | FontAwesome  |        🔄        | PostFooter - Botón de repost      |      `retweet`       |
+|  5  | **Message**          | FontAwesome  |        ✈️        | PostFooter - Botón de mensaje     |    `paper-plane`     |
+|  6  | **Bookmark**         | FontAwesome  |        🔖        | PostFooter - Botón de guardar     |      `bookmark`      |
+
+---
+
+## Ejemplo de Implementación
+
+```tsx
 import { FontAwesome } from "@expo/vector-icons";
-Nota: No necesitas instalar nada adicional, @expo/vector-icons ya viene con Expo.
-```
+import { Text, View } from "react-native";
 
-### 2. Sintaxis Básica
-
-La estructura básica para usar un icono es:
-
-```
-<FontAwesome
-  name="nombre-del-icono"    // Qué icono quieres mostrar
-  size={24}                   // Tamaño en píxeles
-  color="white"               // Color del icono
-/>
-```
-
-### 3. Implementación Real: Icono de Like
-
-Vamos a ver cómo implementé el icono de "like" en PostFooterContainer.tsx:
-
-```
-<View style={styles.iconWithText}>
-  <FontAwesome
-    name="heart"      // Nombre del icono
-    size={24}         // 24 píxeles de tamaño
-    color="white"     // Color blanco
-  />
-  <Text style={styles.text}>{likeCount}</Text>
-</View>
+const ExampleFooter = () => (
+  <View style={{ flexDirection: "row", alignItems: "center" }}>
+    <FontAwesome name="heart" size={24} color="white" />
+    <Text>120</Text>
+    <FontAwesome name="comment" size={24} color="white" />
+    <Text>15</Text>
+  </View>
+);
 ```

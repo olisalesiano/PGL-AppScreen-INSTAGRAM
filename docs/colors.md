@@ -1,6 +1,20 @@
-**Para mantener la consistencia visual de Instagram, he identificado y documentado todos los colores utilizados en la aplicación.**
+# Paleta de Colores - Instagram Clone
 
-Estos colores fueron extraídos observando la interfaz real de Instagram y usando herramientas de selección de color.
+## Objetivo
+
+Mantener la consistencia visual de Instagram mediante la extracción y documentación precisa de todos los colores utilizados en la aplicación.
+
+---
+
+## Metodología de Extracción
+
+Los colores fueron extraídos mediante las siguientes herramientas:
+
+- **Herramienta principal:** Captura de pantalla + [ImageColorPicker.com](https://imagecolorpicker.com/)
+
+---
+
+## Paleta de Colores Implementada
 
 ### Colores Utilizados en el Proyecto
 
@@ -13,4 +27,6 @@ Estos colores fueron extraídos observando la interfaz real de Instagram y usand
 | Gris Claro           | `#f2f2f2`      | <span style="display:inline-block;width:20px;height:20px;background-color:#f2f2f2;border:1px solid #ccc;"></span> | Texto del nombre de la canción                      |
 | Gris Medio           | `#808080`      | <span style="display:inline-block;width:20px;height:20px;background-color:#808080;border:1px solid #ccc;"></span> | Texto de la fecha del post                          |
 
-<!-- me ayudó ia para esta parte 😢  -->
+ <!-- me ayudó ia para esto... 😢  -->
+
+---

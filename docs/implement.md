@@ -1,82 +1,57 @@
-Explico paso a paso cómo implementé el componente PostFooterContainer, que es la parte inferior de cada post con los botones de interacción.
+---
 
-## Paso 1: Definir las Propiedades
+## Posibles Mejoras Futuras
 
-Primero definí qué datos necesita recibir el componente:
+1. **Interactividad**: Agregar funciones `onPress` a los iconos
+2. **Animaciones**: Implementar animaciones al hacer like
+3. **Estado**: Manejar estado local para cambiar color del corazón
+4. **Accesibilidad**: Agregar `accessibilityLabel` a los iconos
 
-typescript
+```typescript
+// Ejemplo con interactividad
+<TouchableOpacity onPress={() => handleLike()}>
+  <FontAwesome 
+    name={isLiked ? "heart" : "heart-o"} 
+    size={24} 
+    color={isLiked ? "red" : "white"} 
+  />
+</TouchableOpacity>
+```
+
+---
+
+### Implementación Detallada de Componentes
+
+## Componente Seleccionado: `PostFooterContainer`
+
+El **PostFooterContainer** es una **molécula** que representa la parte inferior de cada post. Contiene los botones de interacción (likes, comentarios, reposts, mensajes), el botón de guardar y la fecha de publicación.
+
+---
+
+## Estructura del Componente
+
+### 1. Definición de Props
+
+Las **props** son los datos que el componente recibe desde su componente padre para renderizarse correctamente.
+
+```typescript
 type PostFooterProps = {
-likeCount: string;
-commentCount: string;
-repostCount: string;
-messageCount: string;
-date: string;
-};
-Esto significa que cuando uso este componente, debo pasarle estos 5 datos.
-
-## Paso 2: Estructura del Componente
-
-El componente renderiza:
-
-4 botones con sus contadores (like, comentar, compartir, enviar)
-
-1 botón de guardar aparte
-
-La fecha del post
-
-```
-const PostFooterContainer: React.FC<PostFooterProps> = (props: PostFooterProps) => {
-const { likeCount, commentCount, repostCount, messageCount, date } = props;
-
-return (
-<View style={styles.fullContainer}>
-{/_ Botones de interacción _/}
-<View style={styles.container}>
-<View style={styles.leftIcons}>
-{/_ Cada botón con su número _/}
-</View>
-{/_ Botón de guardar _/}
-<FontAwesome name="bookmark" size={24} color="white" />
-</View>
-{/_ Fecha _/}
-<Text style={styles.date}>{date}</Text>
-</View>
-);
+  likeCount: string;
+  commentCount: string;
+  repostCount: string;
+  messageCount: string;
+  date: string;
 };
 ```
 
-## Paso 3: Estilos
+---
 
-Definí los estilos para que se vea como Instagram:
+## Componentes Core Utilizados
 
-```
-const styles = StyleSheet.create({
-container: {
-flexDirection: "row",
-justifyContent: "space-between",
-alignItems: "center",
-backgroundColor: "#0b0e12",
-padding: 8,
-},
-leftIcons: {
-flexDirection: "row",
-gap: 12,
-alignItems: "center",
-},
-// ... más estilos
-});`
-```
+| Componente Core | Cantidad | Propósito                             |
+| --------------- | :------: | ------------------------------------- |
+| `<View>`        |    3     | Contenedores para estructura y layout |
+| `<Text>`        |    5     | Mostrar contadores y fecha            |
+| `<FontAwesome>` |    5     | Iconos de interacción visual          |
 
-## Paso 4: Uso del Componente
-
-Finalmente, así es como uso este componente en el post:
-
-```
-<PostFooterContainer
-  likeCount="62,K"
-  commentCount="112"
-  repostCount="9,3K"
-  messageCount="3,1K"
-  date="24 September, 2025"
-/>
-```
+---

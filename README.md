@@ -1,61 +1,95 @@
-**Esta aplicación es una réplica visual de Instagram. Esto significa que se ve como Instagram, pero los botones y elementos no tienen funcionalidad real. Es como una foto de Instagram, pero construida con código.**
+# Réplica Visual de Instagram
 
-### **_Mi github:_** https://github.com/olisalesiano
+**Esta aplicación es una réplica visual de Instagram desarrollada con React Native y Expo.** Se trata de una implementación estática que reproduce fielmente la interfaz de usuario de Instagram, enfocándose en la apariencia visual y la estructura de componentes.
 
-| Captura original                                                    | Resultado obtenido                                               |
-| ------------------------------------------------------------------- | ---------------------------------------------------------------- |
-| <img src="./docs/data-images/original-Instagram.jpg" width="250px"> | <img src="./docs/data-images/final-Instagram.png" width="250px"> |
+### **Autor:** [olisalesiano](https://github.com/olisalesiano)
 
-## 1. Header de la Aplicación (Parte superior)
+## Objetivo del Proyecto
 
-- **Una flecha hacia atrás** (solo visual, no navega a ningún lado)
-- **El título** `Posts`
-- **Fondo oscuro** que coincide con el tema de Instagram
+Desarrollar una réplica visual de la interfaz de Instagram utilizando React Native, implementando buenas prácticas de desarrollo como:
 
-## 2. Lista de Posts Scrolleable
+- Arquitectura basada en **Atomic Design**
+- Uso correcto de **componentes y props**
+- Implementación de **paleta de colores consistente**
+- Integración de **iconografía con FontAwesome**
+- **Documentación técnica completa**
 
-La parte principal de la app muestra posts que puedes deslizar hacia arriba y hacia abajo (scroll). Cada post incluye:
+---
 
-### **Cabecera del Post:**
+## Resultado Obtenido
 
-- Foto de perfil circular del autor
-- Nombre del autor
-- Icono de música con el nombre de la canción
+|                              **Captura Original de Instagram**                               |                             **Resultado de la Réplica**                              |
+| :------------------------------------------------------------------------------------------: | :----------------------------------------------------------------------------------: |
+| <img src="./docs/data-images/original-Instagram.jpg" width="250px" alt="Instagram Original"> | <img src="./docs/data-images/final-Instagram.png" width="250px" alt="Réplica Final"> |
 
-### **Imagen del Post:**
+---
 
-- La imagen principal a pantalla completa
-- Se adapta al tamaño de la pantalla
+## Características Implementadas
 
-### **Pie del Post:**
+### 1. Header de la Aplicación
 
-**_4 iconos de interacción a la izquierda:_**
+- Flecha de navegación hacia atrás (visual)
+- Título "Posts" centrado
+- Fondo oscuro temático consistente con Instagram
+
+### 2. Lista Scrolleable de Posts
+
+Cada post contiene tres secciones principales:
+
+#### **Cabecera del Post** (`PostHeaderContainer`)
+
+- Imagen de perfil circular del usuario
+- Nombre de usuario
+- Icono musical con nombre de canción
+
+#### **Imagen del Post** (`PostImageContainer`)
+
+- Imagen principal responsive
+- Adaptación automática al tamaño de pantalla
+
+#### **Pie del Post** (`PostFooterContainer`)
+
+**Sección de interacciones:**
 
 - Corazón con contador de likes
 - Comentario con contador
 - Repost con contador
 - Mensaje con contador
+- Botón de guardar (bookmark) alineado a la derecha
 
-**_1 icono a la derecha:_**
+**Información temporal:**
 
-- Guardar (bookmark)
+- Fecha de publicación en formato legible
 
-### **Fecha del post en gris**
+---
 
-Vista abajo del post, justo en el final del 'footer'.
+## Documentación Técnica
 
-## **Documentación Técnica**
+Esta aplicación cuenta con documentación completa y detallada:
 
-Para más detalles sobre cómo se construyó esta aplicación, consulta los documentos relacionados en este repositorio:
+| Documento                     | Descripción                                                       | Enlace                              |
+| ----------------------------- | ----------------------------------------------------------------- | ----------------------------------- |
+| **Paleta de Colores**         | Colores extraídos y documentados con códigos hexadecimales        | [colors.md](docs/colors.md)         |
+| **Estructura de Componentes** | Organización usando Atomic Design (Átomos, Moléculas, Organismos) | [components.md](docs/components.md) |
+| **Implementación Detallada**  | Explicación paso a paso del desarrollo de componentes             | [implement.md](docs/implement.md)   |
+| **Iconografía**               | Tabla completa de iconos con ejemplos de implementación           | [icons.md](docs/icons.md)           |
 
-- **Colores Utilizados** — Paleta de colores y esquema visual  
-  [docs/colors.md](docs/colors.md)
+---
 
-- **Estructura de Componentes** — Organización usando Atomic Design  
-  [docs/structure.md](docs/structure.md)
+## Tecnologías Utilizadas
 
-- **Implementación de Componentes** — Explicación paso a paso del desarrollo  
-  [docs/implementation.md](docs/implementation.md)
+- **React Native** - Framework principal
+- **Expo** - Plataforma de desarrollo
+- **TypeScript** - Tipado estático
+- **@expo/vector-icons** - Librería de iconos (FontAwesome)
 
-- **Iconos Implementados** — Lista completa de iconos y su uso  
-  [docs/icons.md](docs/icons.md)
+---
+
+## Conceptos Aplicados
+
+- **Atomic Design**: Metodología para estructurar componentes
+- **Props & Components**: Comunicación entre componentes
+- **StyleSheet API**: Estilos de React Native
+- **ScrollView**: Lista desplazable de contenido
+
+---
